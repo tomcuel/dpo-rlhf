@@ -1,0 +1,11 @@
+# Packages used by the repo (installed in the user's own environment, e.g. ~/.venvs/global_env).
+# Exact versions of each run are saved in the meta.json next to the results.
+numpy
+scipy
+pandas
+matplotlib
+pyyaml
+# lm/ only
+torch
+transformers
+datasets

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# resumable checkpoints are temporary; logs/configs/figures are kept
+bandit/results/**/checkpoint.npz
+
+# raw logs of the 700 bandit runs (kept locally)
+bandit/results/*/*/
+!bandit/results/*/figures/
+
+# same for lm/: models, raw logs and texts of each run are kept locally; plots, tables and examples are committed
+lm/results/*/*/
+lm/results/*/pairs.json
+lm/results/*/sft.json
