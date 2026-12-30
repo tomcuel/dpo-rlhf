@@ -1,0 +1,17 @@
+# How deterministic must BT preferences be before beta stops controlling the KL?
+# reward_scale = std of r*; |r1 - r2| grows with it, so sigma(r1 - r2) gets closer to 0/1.
+# Deterministic labels at the same scales are the limit case. Adam: gradient scales with beta.
+name: reward_scale
+sweep: reward_scale
+seed: 0
+method: dpo
+env: {env_seed: 0, n_prompts: 10, n_answers: 6, beta: 1.0, reward_scale: 1.0, ref_temperature: 1.0}
+data: {data_seed: 0, n_pairs: 2000, label_mode: bt, flip_prob: 0.0, coverage: 1.0, n_val_pairs: 500}
+train: {steps: 5000, optimizer: adam, lr: 0.05, batch_size: null, log_every: 50, checkpoint_every: 1000,
+        alpha: 1.0, rm_steps: 5000, rm_lr: 20.0, n_samples: 8}
+grid:
+  env.env_seed: [0, 1, 2, 3, 4]
+  data.label_mode: [bt, deterministic]
+  env.reward_scale: [0.3, 1.0, 3.0, 10.0]
+  env.beta: [0.1, 1.0]
+  data.data_seed: [0, 1]

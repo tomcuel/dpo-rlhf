@@ -1,0 +1,30 @@
+# Base bandit config. Values are OUR choices for a small, fast toy problem (not from the paper),
+# except the structure: pairs sampled from pi_ref, then labelled (paper Sec. 4 "DPO outline").
+name: base
+sweep: adhoc
+seed: 0                    # training randomness (minibatches, REINFORCE samples)
+method: dpo                # dpo | unlikelihood | preferred_ft | rm_exact | rm_reinforce | exact_pg_true
+env:
+  env_seed: 0              # fixes r* and pi_ref
+  n_prompts: 10
+  n_answers: 6
+  beta: 1.0                # same beta in the objective (Eq. 3) and in the DPO loss (Eq. 7)
+  reward_scale: 1.0        # std of r*; larger -> BT preferences closer to deterministic
+  ref_temperature: 1.0
+data:
+  data_seed: 0             # fixes the preference dataset
+  n_pairs: 2000
+  label_mode: bt           # bt | deterministic | noisy
+  flip_prob: 0.0           # only for label_mode=noisy
+  coverage: 1.0            # fraction of answers per prompt that can appear in the data
+train:
+  steps: 3000
+  optimizer: gd            # gd | adam
+  lr: 20.0                 # tabular GD: gradients are averaged over pairs, hence small -> large lr (tuned on the smoke run)
+  batch_size: null         # null = full batch
+  log_every: 50
+  checkpoint_every: 500
+  alpha: 1.0               # unlikelihood coefficient (paper C.3: alpha in [0, 1])
+  rm_steps: 3000           # reward model (Eq. 2) training steps, for rm_* methods
+  rm_lr: 20.0
+  n_samples: 8             # REINFORCE samples per prompt per step

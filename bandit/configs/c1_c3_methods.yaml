@@ -1,0 +1,16 @@
+# C1: exact PG on Eq. 3 with r* converges to pi* (Eq. 4).
+# C2: DPO approaches pi* as the number of BT pairs grows.
+# C3: DPO vs the two-stage pipeline (RM Eq. 2 + exact solver / + REINFORCE) on the SAME data.
+name: c1_c3
+sweep: c1_c3_methods
+seed: 0
+method: dpo
+env: {env_seed: 0, n_prompts: 10, n_answers: 6, beta: 1.0, reward_scale: 1.0, ref_temperature: 1.0}
+data: {data_seed: 0, n_pairs: 2000, label_mode: bt, flip_prob: 0.0, coverage: 1.0, n_val_pairs: 500}
+train: {steps: 3000, optimizer: gd, lr: 20.0, batch_size: null, log_every: 25, checkpoint_every: 500,
+        alpha: 1.0, rm_steps: 3000, rm_lr: 20.0, n_samples: 8}
+grid:
+  env.env_seed: [0, 1, 2, 3, 4]      # 5 random bandit instances
+  method: [exact_pg_true, dpo, rm_exact, rm_reinforce]
+  data.n_pairs: [200, 2000, 20000]
+  data.data_seed: [0, 1, 2]
