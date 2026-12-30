@@ -1,0 +1,57 @@
+# IMDb: write positive movie reviews (reduced version of the paper, Sec. 6.1 and App. C.1)
+task: imdb
+model: gpt2                 # small; paper: gpt2-large
+seed: 0
+classifier: siebert/sentiment-roberta-large-english   # the true reward (App. C.1)
+max_new_tokens: 48          # length of the answers (our choice)
+
+sft:                        # pi_ref. Settings are ours: the paper gives none, except 1 epoch (C.1)
+  n_texts: 20000
+  max_len: 128
+  batch_size: 16
+  lr: 5.0e-5
+  log_every: 50
+
+pairs:
+  n_prompts: 5000           # paper: 25,000
+  n_answers: 4              # -> 6 pairs per prompt
+
+dpo:                        # training on the pairs: DPO and Unlikelihood
+  betas: [0.1, 1, 5]        # one DPO run each; paper: 0.05, 0.1, 1, 5
+  alphas: [0.1, 1]          # one Unlikelihood run each; paper: 0.05, 0.1, 0.5, 1
+  lr: 1.0e-6                # App. B
+  warmup_steps: 150         # App. B
+  batch_size: 64            # App. B
+  micro_batch_size: 16      # memory only, same gradient
+  epochs: 1
+  max_grad_norm: 10.0       # our choice
+  log_every: 20
+  eval_every: 100           # paper: every 100 steps (Sec. 6.1)
+
+ppo:                        # from the paper: only the target KLs. The rest: usual values from memory, not checked against TRL
+  target_kls: [3, 6, 12]    # paper: 3, 6, 9, 12
+  init_kl_coef: 0.1
+  kl_horizon: 10000
+  iterations: 300
+  rollout_prompts: 64
+  minibatch_size: 16
+  epochs: 4
+  lr: 1.4e-5
+  clip: 0.2
+  vf_coef: 0.1
+  gamma: 1.0                # episodic task
+  lam: 0.95
+  max_grad_norm: 1.0
+  log_every: 10
+  eval_every: 50
+
+eval:
+  n_prompts: 300
+  n_answers: 4
+
+smoke:                      # used with --smoke: checks that everything runs, not a result
+  sft: {n_texts: 320, log_every: 5}
+  pairs: {n_prompts: 64}
+  dpo: {betas: [0.1], alphas: [1], warmup_steps: 2, log_every: 1, eval_every: 3}
+  ppo: {target_kls: [6], iterations: 4, log_every: 1, eval_every: 2}
+  eval: {n_prompts: 32}
