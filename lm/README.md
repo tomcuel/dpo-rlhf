@@ -8,7 +8,7 @@ python -m lm.run --config lm/configs/imdb.yaml              # full run (or stori
 python -m lm.judge --config lm/configs/stories.yaml         # stories only, after lm.run
 ```
 
-On Kaggle, use [`kaggle.ipynb`](kaggle.ipynb) (GPU T4, Internet on): it runs both tasks, one after the other. Nothing
+On Kaggle, use [`dpo-rlhf.ipynb`](dpo-rlhf.ipynb) (GPU T4 x2, Internet on): it runs both tasks at the same time, one per GPU. Nothing
 needs to be downloaded on the laptop.
 
 ## Files
@@ -59,7 +59,7 @@ zero (there are no checkpoints inside a run, to keep the code simple).
 | Preferred-FT, PPO with a learned reward | not done | simplicity |
 | Unlikelihood left out of summaries and dialogue (C.3) | also run on the stories | to see whether it degenerates |
 | win rate: GPT-4 judge, on summaries and dialogue | Qwen2.5-3B-Instruct, on the stories; weaker judge, not compared with humans | free, fits on a T4 |
-| train "until convergence" (Sec. 6.1) | 1 epoch of DPO, 300 PPO iterations | time |
+| train "until convergence" (Sec. 6.1) | 3 epochs on the pairs for IMDb, 1 for the stories; 300 PPO iterations | time |
 | PPO: target KLs (Sec. 6.1); settings of the TRL library for one run, 1024 samples per PPO step for the authors' own version (C.1) | Common defaults, not precised in the paper| T4; to tune if PPO does not learn |
 | sampling settings and SFT learning rate not given | temperature 1; 48 tokens (stories: 64); lr 5e-5 | our choices |
 

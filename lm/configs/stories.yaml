@@ -31,7 +31,7 @@ dpo:                        # training on the pairs: DPO and Unlikelihood
 ppo:                        # from the paper: only the target KLs. The rest: usual values from memory, not checked against TRL
   target_kls: [3, 6, 12]    # paper: 3, 6, 9, 12
   init_kl_coef: 0.1
-  kl_horizon: 10000
+  kl_horizon: 640           # 10 rollouts. With 10000 the penalty was too slow: every target KL gave the same run
   iterations: 300
   rollout_prompts: 64
   minibatch_size: 16
@@ -43,7 +43,7 @@ ppo:                        # from the paper: only the target KLs. The rest: usu
   lam: 0.95
   max_grad_norm: 1.0
   log_every: 10
-  eval_every: 50
+  eval_every: 25
 
 eval:
   n_prompts: 300
