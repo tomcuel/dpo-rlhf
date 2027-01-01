@@ -1,6 +1,6 @@
 # DPO on a small GPT-2: IMDb and stories
 
-One pipeline, two tasks. **Status:** not run on real data yet.
+One pipeline, two tasks. **Results explained in [`analysis.md`](analysis.md).**
 
 ```bash
 python -m lm.run --config lm/configs/imdb.yaml --smoke      # tiny run, checks that everything works
@@ -26,7 +26,8 @@ needs to be downloaded on the laptop.
 | `utils.py` | config, sampling, log π(y\|x), KL |
 
 ## Results
-Everything goes to `lm/results/<task>/`:
+Everything goes to `lm/results/<task>/`. The `<run>/` folders are too big for git: they are only on the computer of
+the person who ran the notebook.
 
 | File | What it shows |
 |---|---|
@@ -54,13 +55,13 @@ zero (there are no checkpoints inside a run, to keep the code simple).
 | Paper (Sec. 6, App. B and C.1) | Ours | Why |
 |---|---|---|
 | gpt2-large; smaller models "generate low-quality text" (C.1) | gpt2 (small) | T4; read the samples to check the quality |
-| 25,000 prompts | 5,000 | time, to adjust after the smoke run |
+| 25,000 prompts | 5,000 | time |
 | β ∈ {0.05, 0.1, 1, 5}, α ∈ {0.05, 0.1, 0.5, 1}, target KL ∈ {3, 6, 9, 12} | β ∈ {0.1, 1, 5}, α ∈ {0.1, 1}, target KL ∈ {3, 6, 12} | fewer runs |
 | Preferred-FT, PPO with a learned reward | not done | simplicity |
 | Unlikelihood left out of summaries and dialogue (C.3) | also run on the stories | to see whether it degenerates |
 | win rate: GPT-4 judge, on summaries and dialogue | Qwen2.5-3B-Instruct, on the stories; weaker judge, not compared with humans | free, fits on a T4 |
 | train "until convergence" (Sec. 6.1) | 3 epochs on the pairs for IMDb, 1 for the stories; 300 PPO iterations | time |
-| PPO: target KLs (Sec. 6.1); settings of the TRL library for one run, 1024 samples per PPO step for the authors' own version (C.1) | Common defaults, not precised in the paper| T4; to tune if PPO does not learn |
+| PPO: target KLs (Sec. 6.1); settings of the TRL library for one run, 1024 samples per PPO step for the authors' own version (C.1) | Common defaults, not precised in the paper| T4; not tuned, and unstable (see `analysis.md`) |
 | sampling settings and SFT learning rate not given | temperature 1; 48 tokens (stories: 64); lr 5e-5 | our choices |
 
 DPO's own settings are those of App. B: RMSprop, lr 1e-6, batch 64, 150 warm-up steps.

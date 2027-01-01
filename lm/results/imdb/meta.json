@@ -1,0 +1,69 @@
+{
+ "config": {
+  "task": "imdb",
+  "model": "gpt2",
+  "seed": 0,
+  "classifier": "siebert/sentiment-roberta-large-english",
+  "max_new_tokens": 48,
+  "sft": {
+   "n_texts": 20000,
+   "max_len": 128,
+   "batch_size": 16,
+   "lr": 5e-05,
+   "log_every": 50
+  },
+  "pairs": {
+   "n_prompts": 5000,
+   "n_answers": 4
+  },
+  "dpo": {
+   "betas": [
+    0.1,
+    1,
+    5
+   ],
+   "alphas": [
+    0.1,
+    1
+   ],
+   "lr": 1e-06,
+   "warmup_steps": 150,
+   "batch_size": 64,
+   "micro_batch_size": 16,
+   "epochs": 3,
+   "max_grad_norm": 10.0,
+   "log_every": 20,
+   "eval_every": 100
+  },
+  "ppo": {
+   "target_kls": [
+    3,
+    6,
+    12
+   ],
+   "init_kl_coef": 0.1,
+   "kl_horizon": 640,
+   "iterations": 300,
+   "rollout_prompts": 64,
+   "minibatch_size": 16,
+   "epochs": 4,
+   "lr": 1.4e-05,
+   "clip": 0.2,
+   "vf_coef": 0.1,
+   "gamma": 1.0,
+   "lam": 0.95,
+   "max_grad_norm": 1.0,
+   "log_every": 10,
+   "eval_every": 25
+  },
+  "eval": {
+   "n_prompts": 300,
+   "n_answers": 4
+  }
+ },
+ "commit": "9f6cf3614d260b0dcc1b46b77283d7e2164fefc2",
+ "uncommitted_changes": true,
+ "torch": "2.11.0+cu130",
+ "transformers": "5.20.2",
+ "gpu": "Tesla T4"
+}

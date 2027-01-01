@@ -1,0 +1,610 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Generating train split:   0%|          | 0/25000 [00:00<?, ? examples/s]Generating train split:  48%|████▊     | 12000/25000 [00:00<00:00, 114057.79 examples/s]Generating train split: 100%|██████████| 25000/25000 [00:00<00:00, 145433.56 examples/s]
+Generating test split:   0%|          | 0/25000 [00:00<?, ? examples/s]Generating test split:  68%|██████▊   | 17000/25000 [00:00<00:00, 161935.62 examples/s]Generating test split: 100%|██████████| 25000/25000 [00:00<00:00, 171146.90 examples/s]
+Generating unsupervised split:   0%|          | 0/50000 [00:00<?, ? examples/s]Generating unsupervised split:  22%|██▏       | 11000/50000 [00:00<00:00, 103034.59 examples/s]Generating unsupervised split:  56%|█████▌    | 28000/50000 [00:00<00:00, 139638.93 examples/s]Generating unsupervised split:  88%|████████▊ | 44000/50000 [00:00<00:00, 143752.21 examples/s]Generating unsupervised split: 100%|██████████| 50000/50000 [00:00<00:00, 140335.36 examples/s]
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (1264 > 1024). Running this sequence through the model will result in indexing errors
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2545.54it/s]
+[sft] step 1/1250  loss 3.730
+[sft] step 51/1250  loss 3.690
+[sft] step 101/1250  loss 3.611
+[sft] step 151/1250  loss 3.628
+[sft] step 201/1250  loss 3.500
+[sft] step 251/1250  loss 3.809
+[sft] step 301/1250  loss 3.569
+[sft] step 351/1250  loss 3.665
+[sft] step 401/1250  loss 3.396
+[sft] step 451/1250  loss 3.574
+[sft] step 501/1250  loss 3.638
+[sft] step 551/1250  loss 3.682
+[sft] step 601/1250  loss 3.781
+[sft] step 651/1250  loss 3.824
+[sft] step 701/1250  loss 3.697
+[sft] step 751/1250  loss 3.685
+[sft] step 801/1250  loss 3.840
+[sft] step 851/1250  loss 3.591
+[sft] step 901/1250  loss 3.773
+[sft] step 951/1250  loss 3.532
+[sft] step 1001/1250  loss 3.612
+[sft] step 1051/1250  loss 3.607
+[sft] step 1101/1250  loss 3.442
+[sft] step 1151/1250  loss 3.556
+[sft] step 1201/1250  loss 3.823
+[sft] step 1250/1250  loss 3.609
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.72it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  1.72it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2904.62it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 13218.93it/s]
+[pairs] 29999 pairs from 5000 prompts, 1 ties dropped
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2733.49it/s]
+[eval dpo_beta0.1] step 0  reward 0.452  kl 0.000  win rate 0.50
+[dpo beta=0.1] step 1/1404  loss 0.693  accuracy 0.47
+[dpo beta=0.1] step 21/1404  loss 0.692  accuracy 0.62
+[dpo beta=0.1] step 41/1404  loss 0.690  accuracy 0.73
+[dpo beta=0.1] step 61/1404  loss 0.689  accuracy 0.70
+[dpo beta=0.1] step 81/1404  loss 0.688  accuracy 0.67
+[eval dpo_beta0.1] step 100  reward 0.519  kl 0.049  win rate 0.55
+[dpo beta=0.1] step 101/1404  loss 0.680  accuracy 0.80
+[dpo beta=0.1] step 121/1404  loss 0.680  accuracy 0.69
+[dpo beta=0.1] step 141/1404  loss 0.675  accuracy 0.69
+[dpo beta=0.1] step 161/1404  loss 0.674  accuracy 0.75
+[dpo beta=0.1] step 181/1404  loss 0.660  accuracy 0.75
+[eval dpo_beta0.1] step 200  reward 0.644  kl 0.339  win rate 0.65
+[dpo beta=0.1] step 201/1404  loss 0.671  accuracy 0.69
+[dpo beta=0.1] step 221/1404  loss 0.651  accuracy 0.81
+[dpo beta=0.1] step 241/1404  loss 0.651  accuracy 0.78
+[dpo beta=0.1] step 261/1404  loss 0.665  accuracy 0.69
+[dpo beta=0.1] step 281/1404  loss 0.631  accuracy 0.81
+[eval dpo_beta0.1] step 300  reward 0.731  kl 0.847  win rate 0.71
+[dpo beta=0.1] step 301/1404  loss 0.637  accuracy 0.75
+[dpo beta=0.1] step 321/1404  loss 0.653  accuracy 0.64
+[dpo beta=0.1] step 341/1404  loss 0.645  accuracy 0.70
+[dpo beta=0.1] step 361/1404  loss 0.626  accuracy 0.80
+[dpo beta=0.1] step 381/1404  loss 0.650  accuracy 0.62
+[eval dpo_beta0.1] step 400  reward 0.790  kl 1.467  win rate 0.75
+[dpo beta=0.1] step 401/1404  loss 0.613  accuracy 0.73
+[dpo beta=0.1] step 421/1404  loss 0.624  accuracy 0.72
+[dpo beta=0.1] step 441/1404  loss 0.609  accuracy 0.81
+[dpo beta=0.1] step 461/1404  loss 0.652  accuracy 0.64
+[dpo beta=0.1] step 481/1404  loss 0.602  accuracy 0.75
+[eval dpo_beta0.1] step 500  reward 0.835  kl 2.197  win rate 0.80
+[dpo beta=0.1] step 501/1404  loss 0.583  accuracy 0.81
+[dpo beta=0.1] step 521/1404  loss 0.600  accuracy 0.77
+[dpo beta=0.1] step 541/1404  loss 0.625  accuracy 0.62
+[dpo beta=0.1] step 561/1404  loss 0.622  accuracy 0.61
+[dpo beta=0.1] step 581/1404  loss 0.551  accuracy 0.81
+[eval dpo_beta0.1] step 600  reward 0.866  kl 2.875  win rate 0.82
+[dpo beta=0.1] step 601/1404  loss 0.598  accuracy 0.70
+[dpo beta=0.1] step 621/1404  loss 0.606  accuracy 0.70
+[dpo beta=0.1] step 641/1404  loss 0.582  accuracy 0.72
+[dpo beta=0.1] step 661/1404  loss 0.572  accuracy 0.70
+[dpo beta=0.1] step 681/1404  loss 0.585  accuracy 0.78
+[eval dpo_beta0.1] step 700  reward 0.899  kl 3.508  win rate 0.85
+[dpo beta=0.1] step 701/1404  loss 0.596  accuracy 0.73
+[dpo beta=0.1] step 721/1404  loss 0.539  accuracy 0.78
+[dpo beta=0.1] step 741/1404  loss 0.601  accuracy 0.64
+[dpo beta=0.1] step 761/1404  loss 0.564  accuracy 0.75
+[dpo beta=0.1] step 781/1404  loss 0.589  accuracy 0.67
+[eval dpo_beta0.1] step 800  reward 0.911  kl 4.154  win rate 0.87
+[dpo beta=0.1] step 801/1404  loss 0.585  accuracy 0.64
+[dpo beta=0.1] step 821/1404  loss 0.576  accuracy 0.67
+[dpo beta=0.1] step 841/1404  loss 0.547  accuracy 0.77
+[dpo beta=0.1] step 861/1404  loss 0.585  accuracy 0.70
+[dpo beta=0.1] step 881/1404  loss 0.609  accuracy 0.62
+[eval dpo_beta0.1] step 900  reward 0.920  kl 4.757  win rate 0.88
+[dpo beta=0.1] step 901/1404  loss 0.537  accuracy 0.78
+[dpo beta=0.1] step 921/1404  loss 0.552  accuracy 0.70
+[dpo beta=0.1] step 941/1404  loss 0.534  accuracy 0.77
+[dpo beta=0.1] step 961/1404  loss 0.473  accuracy 0.81
+[dpo beta=0.1] step 981/1404  loss 0.500  accuracy 0.81
+[eval dpo_beta0.1] step 1000  reward 0.933  kl 5.295  win rate 0.89
+[dpo beta=0.1] step 1001/1404  loss 0.507  accuracy 0.80
+[dpo beta=0.1] step 1021/1404  loss 0.524  accuracy 0.81
+[dpo beta=0.1] step 1041/1404  loss 0.582  accuracy 0.72
+[dpo beta=0.1] step 1061/1404  loss 0.551  accuracy 0.81
+[dpo beta=0.1] step 1081/1404  loss 0.539  accuracy 0.70
+[eval dpo_beta0.1] step 1100  reward 0.947  kl 5.649  win rate 0.91
+[dpo beta=0.1] step 1101/1404  loss 0.554  accuracy 0.73
+[dpo beta=0.1] step 1121/1404  loss 0.509  accuracy 0.80
+[dpo beta=0.1] step 1141/1404  loss 0.499  accuracy 0.77
+[dpo beta=0.1] step 1161/1404  loss 0.521  accuracy 0.80
+[dpo beta=0.1] step 1181/1404  loss 0.500  accuracy 0.77
+[eval dpo_beta0.1] step 1200  reward 0.951  kl 6.043  win rate 0.92
+[dpo beta=0.1] step 1201/1404  loss 0.584  accuracy 0.81
+[dpo beta=0.1] step 1221/1404  loss 0.554  accuracy 0.72
+[dpo beta=0.1] step 1241/1404  loss 0.544  accuracy 0.69
+[dpo beta=0.1] step 1261/1404  loss 0.584  accuracy 0.69
+[dpo beta=0.1] step 1281/1404  loss 0.543  accuracy 0.77
+[eval dpo_beta0.1] step 1300  reward 0.959  kl 6.312  win rate 0.92
+[dpo beta=0.1] step 1301/1404  loss 0.551  accuracy 0.75
+[dpo beta=0.1] step 1321/1404  loss 0.521  accuracy 0.80
+[dpo beta=0.1] step 1341/1404  loss 0.488  accuracy 0.81
+[dpo beta=0.1] step 1361/1404  loss 0.520  accuracy 0.78
+[dpo beta=0.1] step 1381/1404  loss 0.504  accuracy 0.72
+[eval dpo_beta0.1] step 1400  reward 0.953  kl 6.570  win rate 0.92
+[dpo beta=0.1] step 1401/1404  loss 0.549  accuracy 0.72
+[eval dpo_beta0.1] step 1404  reward 0.951  kl 6.576  win rate 0.92
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2934.85it/s]
+[eval dpo_beta1] step 0  reward 0.452  kl 0.000  win rate 0.50
+[dpo beta=1] step 1/1404  loss 0.693  accuracy 0.47
+[dpo beta=1] step 21/1404  loss 0.686  accuracy 0.64
+[dpo beta=1] step 41/1404  loss 0.669  accuracy 0.75
+[dpo beta=1] step 61/1404  loss 0.657  accuracy 0.70
+[dpo beta=1] step 81/1404  loss 0.655  accuracy 0.66
+[eval dpo_beta1] step 100  reward 0.515  kl 0.032  win rate 0.54
+[dpo beta=1] step 101/1404  loss 0.600  accuracy 0.80
+[dpo beta=1] step 121/1404  loss 0.601  accuracy 0.70
+[dpo beta=1] step 141/1404  loss 0.584  accuracy 0.72
+[dpo beta=1] step 161/1404  loss 0.589  accuracy 0.77
+[dpo beta=1] step 181/1404  loss 0.530  accuracy 0.81
+[eval dpo_beta1] step 200  reward 0.573  kl 0.112  win rate 0.60
+[dpo beta=1] step 201/1404  loss 0.596  accuracy 0.70
+[dpo beta=1] step 221/1404  loss 0.510  accuracy 0.84
+[dpo beta=1] step 241/1404  loss 0.509  accuracy 0.83
+[dpo beta=1] step 261/1404  loss 0.581  accuracy 0.70
+[dpo beta=1] step 281/1404  loss 0.470  accuracy 0.83
+[eval dpo_beta1] step 300  reward 0.597  kl 0.191  win rate 0.62
+[dpo beta=1] step 301/1404  loss 0.496  accuracy 0.83
+[dpo beta=1] step 321/1404  loss 0.564  accuracy 0.69
+[dpo beta=1] step 341/1404  loss 0.550  accuracy 0.78
+[dpo beta=1] step 361/1404  loss 0.466  accuracy 0.81
+[dpo beta=1] step 381/1404  loss 0.546  accuracy 0.73
+[eval dpo_beta1] step 400  reward 0.623  kl 0.232  win rate 0.63
+[dpo beta=1] step 401/1404  loss 0.459  accuracy 0.78
+[dpo beta=1] step 421/1404  loss 0.515  accuracy 0.73
+[dpo beta=1] step 441/1404  loss 0.480  accuracy 0.81
+[dpo beta=1] step 461/1404  loss 0.573  accuracy 0.73
+[dpo beta=1] step 481/1404  loss 0.432  accuracy 0.86
+[eval dpo_beta1] step 500  reward 0.631  kl 0.286  win rate 0.64
+[dpo beta=1] step 501/1404  loss 0.383  accuracy 0.89
+[dpo beta=1] step 521/1404  loss 0.372  accuracy 0.94
+[dpo beta=1] step 541/1404  loss 0.443  accuracy 0.80
+[dpo beta=1] step 561/1404  loss 0.441  accuracy 0.83
+[dpo beta=1] step 581/1404  loss 0.336  accuracy 0.94
+[eval dpo_beta1] step 600  reward 0.642  kl 0.303  win rate 0.65
+[dpo beta=1] step 601/1404  loss 0.404  accuracy 0.89
+[dpo beta=1] step 621/1404  loss 0.384  accuracy 0.88
+[dpo beta=1] step 641/1404  loss 0.386  accuracy 0.86
+[dpo beta=1] step 661/1404  loss 0.373  accuracy 0.91
+[dpo beta=1] step 681/1404  loss 0.389  accuracy 0.89
+[eval dpo_beta1] step 700  reward 0.652  kl 0.323  win rate 0.65
+[dpo beta=1] step 701/1404  loss 0.411  accuracy 0.84
+[dpo beta=1] step 721/1404  loss 0.378  accuracy 0.86
+[dpo beta=1] step 741/1404  loss 0.416  accuracy 0.84
+[dpo beta=1] step 761/1404  loss 0.393  accuracy 0.83
+[dpo beta=1] step 781/1404  loss 0.390  accuracy 0.83
+[eval dpo_beta1] step 800  reward 0.657  kl 0.346  win rate 0.66
+[dpo beta=1] step 801/1404  loss 0.416  accuracy 0.80
+[dpo beta=1] step 821/1404  loss 0.400  accuracy 0.80
+[dpo beta=1] step 841/1404  loss 0.356  accuracy 0.89
+[dpo beta=1] step 861/1404  loss 0.421  accuracy 0.81
+[dpo beta=1] step 881/1404  loss 0.438  accuracy 0.77
+[eval dpo_beta1] step 900  reward 0.645  kl 0.369  win rate 0.65
+[dpo beta=1] step 901/1404  loss 0.362  accuracy 0.88
+[dpo beta=1] step 921/1404  loss 0.387  accuracy 0.83
+[dpo beta=1] step 941/1404  loss 0.295  accuracy 0.95
+[dpo beta=1] step 961/1404  loss 0.260  accuracy 0.94
+[dpo beta=1] step 981/1404  loss 0.274  accuracy 0.95
+[eval dpo_beta1] step 1000  reward 0.661  kl 0.393  win rate 0.66
+[dpo beta=1] step 1001/1404  loss 0.305  accuracy 0.92
+[dpo beta=1] step 1021/1404  loss 0.291  accuracy 0.92
+[dpo beta=1] step 1041/1404  loss 0.303  accuracy 0.94
+[dpo beta=1] step 1061/1404  loss 0.322  accuracy 0.92
+[dpo beta=1] step 1081/1404  loss 0.285  accuracy 0.97
+[eval dpo_beta1] step 1100  reward 0.665  kl 0.419  win rate 0.66
+[dpo beta=1] step 1101/1404  loss 0.318  accuracy 0.91
+[dpo beta=1] step 1121/1404  loss 0.229  accuracy 0.95
+[dpo beta=1] step 1141/1404  loss 0.277  accuracy 0.95
+[dpo beta=1] step 1161/1404  loss 0.322  accuracy 0.91
+[dpo beta=1] step 1181/1404  loss 0.291  accuracy 0.89
+[eval dpo_beta1] step 1200  reward 0.681  kl 0.463  win rate 0.68
+[dpo beta=1] step 1201/1404  loss 0.357  accuracy 0.91
+[dpo beta=1] step 1221/1404  loss 0.356  accuracy 0.88
+[dpo beta=1] step 1241/1404  loss 0.305  accuracy 0.88
+[dpo beta=1] step 1261/1404  loss 0.345  accuracy 0.89
+[dpo beta=1] step 1281/1404  loss 0.330  accuracy 0.95
+[eval dpo_beta1] step 1300  reward 0.684  kl 0.477  win rate 0.68
+[dpo beta=1] step 1301/1404  loss 0.319  accuracy 0.91
+[dpo beta=1] step 1321/1404  loss 0.282  accuracy 0.92
+[dpo beta=1] step 1341/1404  loss 0.257  accuracy 0.95
+[dpo beta=1] step 1361/1404  loss 0.269  accuracy 0.95
+[dpo beta=1] step 1381/1404  loss 0.272  accuracy 0.95
+[eval dpo_beta1] step 1400  reward 0.677  kl 0.477  win rate 0.68
+[dpo beta=1] step 1401/1404  loss 0.289  accuracy 0.92
+[eval dpo_beta1] step 1404  reward 0.677  kl 0.480  win rate 0.67
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2800.35it/s]
+[eval dpo_beta5] step 0  reward 0.452  kl 0.000  win rate 0.50
+[dpo beta=5] step 1/1404  loss 0.693  accuracy 0.47
+[dpo beta=5] step 21/1404  loss 0.661  accuracy 0.66
+[dpo beta=5] step 41/1404  loss 0.607  accuracy 0.75
+[dpo beta=5] step 61/1404  loss 0.593  accuracy 0.69
+[dpo beta=5] step 81/1404  loss 0.617  accuracy 0.69
+[eval dpo_beta5] step 100  reward 0.486  kl 0.009  win rate 0.52
+[dpo beta=5] step 101/1404  loss 0.526  accuracy 0.73
+[dpo beta=5] step 121/1404  loss 0.498  accuracy 0.75
+[dpo beta=5] step 141/1404  loss 0.489  accuracy 0.75
+[dpo beta=5] step 161/1404  loss 0.508  accuracy 0.75
+[dpo beta=5] step 181/1404  loss 0.454  accuracy 0.80
+[eval dpo_beta5] step 200  reward 0.498  kl 0.015  win rate 0.53
+[dpo beta=5] step 201/1404  loss 0.558  accuracy 0.72
+[dpo beta=5] step 221/1404  loss 0.443  accuracy 0.83
+[dpo beta=5] step 241/1404  loss 0.456  accuracy 0.83
+[dpo beta=5] step 261/1404  loss 0.506  accuracy 0.73
+[dpo beta=5] step 281/1404  loss 0.380  accuracy 0.81
+[eval dpo_beta5] step 300  reward 0.518  kl 0.026  win rate 0.55
+[dpo beta=5] step 301/1404  loss 0.400  accuracy 0.80
+[dpo beta=5] step 321/1404  loss 0.531  accuracy 0.77
+[dpo beta=5] step 341/1404  loss 0.469  accuracy 0.77
+[dpo beta=5] step 361/1404  loss 0.363  accuracy 0.81
+[dpo beta=5] step 381/1404  loss 0.454  accuracy 0.78
+[eval dpo_beta5] step 400  reward 0.510  kl 0.027  win rate 0.54
+[dpo beta=5] step 401/1404  loss 0.355  accuracy 0.86
+[dpo beta=5] step 421/1404  loss 0.435  accuracy 0.81
+[dpo beta=5] step 441/1404  loss 0.420  accuracy 0.75
+[dpo beta=5] step 461/1404  loss 0.498  accuracy 0.77
+[dpo beta=5] step 481/1404  loss 0.194  accuracy 0.95
+[eval dpo_beta5] step 500  reward 0.533  kl 0.037  win rate 0.56
+[dpo beta=5] step 501/1404  loss 0.189  accuracy 0.95
+[dpo beta=5] step 521/1404  loss 0.150  accuracy 0.97
+[dpo beta=5] step 541/1404  loss 0.185  accuracy 0.97
+[dpo beta=5] step 561/1404  loss 0.265  accuracy 0.88
+[dpo beta=5] step 581/1404  loss 0.161  accuracy 0.97
+[eval dpo_beta5] step 600  reward 0.535  kl 0.041  win rate 0.57
+[dpo beta=5] step 601/1404  loss 0.210  accuracy 0.92
+[dpo beta=5] step 621/1404  loss 0.141  accuracy 0.98
+[dpo beta=5] step 641/1404  loss 0.283  accuracy 0.91
+[dpo beta=5] step 661/1404  loss 0.204  accuracy 0.92
+[dpo beta=5] step 681/1404  loss 0.237  accuracy 0.95
+[eval dpo_beta5] step 700  reward 0.540  kl 0.047  win rate 0.57
+[dpo beta=5] step 701/1404  loss 0.253  accuracy 0.88
+[dpo beta=5] step 721/1404  loss 0.243  accuracy 0.91
+[dpo beta=5] step 741/1404  loss 0.197  accuracy 0.94
+[dpo beta=5] step 761/1404  loss 0.252  accuracy 0.86
+[dpo beta=5] step 781/1404  loss 0.215  accuracy 0.94
+[eval dpo_beta5] step 800  reward 0.539  kl 0.049  win rate 0.57
+[dpo beta=5] step 801/1404  loss 0.242  accuracy 0.89
+[dpo beta=5] step 821/1404  loss 0.228  accuracy 0.89
+[dpo beta=5] step 841/1404  loss 0.272  accuracy 0.88
+[dpo beta=5] step 861/1404  loss 0.232  accuracy 0.94
+[dpo beta=5] step 881/1404  loss 0.269  accuracy 0.89
+[eval dpo_beta5] step 900  reward 0.539  kl 0.054  win rate 0.57
+[dpo beta=5] step 901/1404  loss 0.217  accuracy 0.97
+[dpo beta=5] step 921/1404  loss 0.226  accuracy 0.92
+[dpo beta=5] step 941/1404  loss 0.090  accuracy 1.00
+[dpo beta=5] step 961/1404  loss 0.085  accuracy 0.98
+[dpo beta=5] step 981/1404  loss 0.094  accuracy 0.97
+[eval dpo_beta5] step 1000  reward 0.550  kl 0.066  win rate 0.58
+[dpo beta=5] step 1001/1404  loss 0.126  accuracy 0.98
+[dpo beta=5] step 1021/1404  loss 0.106  accuracy 1.00
+[dpo beta=5] step 1041/1404  loss 0.097  accuracy 0.98
+[dpo beta=5] step 1061/1404  loss 0.106  accuracy 1.00
+[dpo beta=5] step 1081/1404  loss 0.087  accuracy 0.97
+[eval dpo_beta5] step 1100  reward 0.558  kl 0.071  win rate 0.59
+[dpo beta=5] step 1101/1404  loss 0.103  accuracy 0.98
+[dpo beta=5] step 1121/1404  loss 0.089  accuracy 0.95
+[dpo beta=5] step 1141/1404  loss 0.094  accuracy 1.00
+[dpo beta=5] step 1161/1404  loss 0.121  accuracy 0.97
+[dpo beta=5] step 1181/1404  loss 0.142  accuracy 0.95
+[eval dpo_beta5] step 1200  reward 0.562  kl 0.081  win rate 0.59
+[dpo beta=5] step 1201/1404  loss 0.124  accuracy 1.00
+[dpo beta=5] step 1221/1404  loss 0.169  accuracy 0.95
+[dpo beta=5] step 1241/1404  loss 0.128  accuracy 0.97
+[dpo beta=5] step 1261/1404  loss 0.128  accuracy 1.00
+[dpo beta=5] step 1281/1404  loss 0.152  accuracy 0.95
+[eval dpo_beta5] step 1300  reward 0.560  kl 0.082  win rate 0.58
+[dpo beta=5] step 1301/1404  loss 0.192  accuracy 0.95
+[dpo beta=5] step 1321/1404  loss 0.118  accuracy 0.97
+[dpo beta=5] step 1341/1404  loss 0.100  accuracy 0.97
+[dpo beta=5] step 1361/1404  loss 0.143  accuracy 0.95
+[dpo beta=5] step 1381/1404  loss 0.115  accuracy 0.97
+[eval dpo_beta5] step 1400  reward 0.569  kl 0.087  win rate 0.59
+[dpo beta=5] step 1401/1404  loss 0.142  accuracy 0.97
+[eval dpo_beta5] step 1404  reward 0.566  kl 0.086  win rate 0.59
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2473.29it/s]
+[eval unlikelihood_alpha0.1] step 0  reward 0.452  kl 0.000  win rate 0.50
+[unlikelihood alpha=0.1] step 1/1404  loss 164.592  accuracy 0.47
+[unlikelihood alpha=0.1] step 21/1404  loss 164.978  accuracy 0.58
+[unlikelihood alpha=0.1] step 41/1404  loss 169.930  accuracy 0.73
+[unlikelihood alpha=0.1] step 61/1404  loss 167.560  accuracy 0.66
+[unlikelihood alpha=0.1] step 81/1404  loss 172.729  accuracy 0.61
+[eval unlikelihood_alpha0.1] step 100  reward 0.496  kl 0.017  win rate 0.54
+[unlikelihood alpha=0.1] step 101/1404  loss 167.105  accuracy 0.75
+[unlikelihood alpha=0.1] step 121/1404  loss 169.095  accuracy 0.67
+[unlikelihood alpha=0.1] step 141/1404  loss 161.237  accuracy 0.70
+[unlikelihood alpha=0.1] step 161/1404  loss 161.358  accuracy 0.69
+[unlikelihood alpha=0.1] step 181/1404  loss 172.450  accuracy 0.80
+[eval unlikelihood_alpha0.1] step 200  reward 0.531  kl 0.049  win rate 0.56
+[unlikelihood alpha=0.1] step 201/1404  loss 167.010  accuracy 0.73
+[unlikelihood alpha=0.1] step 221/1404  loss 167.965  accuracy 0.83
+[unlikelihood alpha=0.1] step 241/1404  loss 162.613  accuracy 0.80
+[unlikelihood alpha=0.1] step 261/1404  loss 166.330  accuracy 0.66
+[unlikelihood alpha=0.1] step 281/1404  loss 160.379  accuracy 0.78
+[eval unlikelihood_alpha0.1] step 300  reward 0.544  kl 0.072  win rate 0.57
+[unlikelihood alpha=0.1] step 301/1404  loss 173.030  accuracy 0.78
+[unlikelihood alpha=0.1] step 321/1404  loss 164.718  accuracy 0.73
+[unlikelihood alpha=0.1] step 341/1404  loss 169.695  accuracy 0.72
+[unlikelihood alpha=0.1] step 361/1404  loss 173.480  accuracy 0.80
+[unlikelihood alpha=0.1] step 381/1404  loss 165.072  accuracy 0.70
+[eval unlikelihood_alpha0.1] step 400  reward 0.552  kl 0.087  win rate 0.58
+[unlikelihood alpha=0.1] step 401/1404  loss 159.483  accuracy 0.83
+[unlikelihood alpha=0.1] step 421/1404  loss 163.909  accuracy 0.80
+[unlikelihood alpha=0.1] step 441/1404  loss 164.164  accuracy 0.78
+[unlikelihood alpha=0.1] step 461/1404  loss 157.152  accuracy 0.77
+[unlikelihood alpha=0.1] step 481/1404  loss 160.758  accuracy 0.81
+[eval unlikelihood_alpha0.1] step 500  reward 0.553  kl 0.101  win rate 0.58
+[unlikelihood alpha=0.1] step 501/1404  loss 162.635  accuracy 0.89
+[unlikelihood alpha=0.1] step 521/1404  loss 167.522  accuracy 0.86
+[unlikelihood alpha=0.1] step 541/1404  loss 165.024  accuracy 0.81
+[unlikelihood alpha=0.1] step 561/1404  loss 167.408  accuracy 0.72
+[unlikelihood alpha=0.1] step 581/1404  loss 158.283  accuracy 0.91
+[eval unlikelihood_alpha0.1] step 600  reward 0.562  kl 0.104  win rate 0.58
+[unlikelihood alpha=0.1] step 601/1404  loss 166.224  accuracy 0.84
+[unlikelihood alpha=0.1] step 621/1404  loss 160.506  accuracy 0.89
+[unlikelihood alpha=0.1] step 641/1404  loss 169.345  accuracy 0.83
+[unlikelihood alpha=0.1] step 661/1404  loss 166.932  accuracy 0.77
+[unlikelihood alpha=0.1] step 681/1404  loss 165.387  accuracy 0.89
+[eval unlikelihood_alpha0.1] step 700  reward 0.551  kl 0.105  win rate 0.57
+[unlikelihood alpha=0.1] step 701/1404  loss 162.397  accuracy 0.78
+[unlikelihood alpha=0.1] step 721/1404  loss 165.505  accuracy 0.86
+[unlikelihood alpha=0.1] step 741/1404  loss 166.783  accuracy 0.84
+[unlikelihood alpha=0.1] step 761/1404  loss 166.221  accuracy 0.80
+[unlikelihood alpha=0.1] step 781/1404  loss 168.186  accuracy 0.84
+[eval unlikelihood_alpha0.1] step 800  reward 0.562  kl 0.118  win rate 0.58
+[unlikelihood alpha=0.1] step 801/1404  loss 161.892  accuracy 0.80
+[unlikelihood alpha=0.1] step 821/1404  loss 162.186  accuracy 0.78
+[unlikelihood alpha=0.1] step 841/1404  loss 165.616  accuracy 0.89
+[unlikelihood alpha=0.1] step 861/1404  loss 164.682  accuracy 0.78
+[unlikelihood alpha=0.1] step 881/1404  loss 168.345  accuracy 0.73
+[eval unlikelihood_alpha0.1] step 900  reward 0.567  kl 0.127  win rate 0.58
+[unlikelihood alpha=0.1] step 901/1404  loss 158.549  accuracy 0.86
+[unlikelihood alpha=0.1] step 921/1404  loss 162.876  accuracy 0.80
+[unlikelihood alpha=0.1] step 941/1404  loss 170.018  accuracy 0.94
+[unlikelihood alpha=0.1] step 961/1404  loss 161.636  accuracy 0.92
+[unlikelihood alpha=0.1] step 981/1404  loss 162.278  accuracy 0.97
+[eval unlikelihood_alpha0.1] step 1000  reward 0.574  kl 0.134  win rate 0.59
+[unlikelihood alpha=0.1] step 1001/1404  loss 167.867  accuracy 0.92
+[unlikelihood alpha=0.1] step 1021/1404  loss 167.405  accuracy 0.94
+[unlikelihood alpha=0.1] step 1041/1404  loss 165.299  accuracy 0.91
+[unlikelihood alpha=0.1] step 1061/1404  loss 159.137  accuracy 0.89
+[unlikelihood alpha=0.1] step 1081/1404  loss 164.961  accuracy 0.84
+[eval unlikelihood_alpha0.1] step 1100  reward 0.565  kl 0.143  win rate 0.59
+[unlikelihood alpha=0.1] step 1101/1404  loss 167.987  accuracy 0.81
+[unlikelihood alpha=0.1] step 1121/1404  loss 160.097  accuracy 0.98
+[unlikelihood alpha=0.1] step 1141/1404  loss 164.859  accuracy 0.89
+[unlikelihood alpha=0.1] step 1161/1404  loss 171.685  accuracy 0.88
+[unlikelihood alpha=0.1] step 1181/1404  loss 163.371  accuracy 0.91
+[eval unlikelihood_alpha0.1] step 1200  reward 0.563  kl 0.157  win rate 0.58
+[unlikelihood alpha=0.1] step 1201/1404  loss 160.794  accuracy 0.84
+[unlikelihood alpha=0.1] step 1221/1404  loss 161.396  accuracy 0.84
+[unlikelihood alpha=0.1] step 1241/1404  loss 165.965  accuracy 0.81
+[unlikelihood alpha=0.1] step 1261/1404  loss 165.140  accuracy 0.84
+[unlikelihood alpha=0.1] step 1281/1404  loss 161.379  accuracy 0.80
+[eval unlikelihood_alpha0.1] step 1300  reward 0.553  kl 0.154  win rate 0.57
+[unlikelihood alpha=0.1] step 1301/1404  loss 165.231  accuracy 0.89
+[unlikelihood alpha=0.1] step 1321/1404  loss 165.877  accuracy 0.89
+[unlikelihood alpha=0.1] step 1341/1404  loss 163.181  accuracy 0.89
+[unlikelihood alpha=0.1] step 1361/1404  loss 168.840  accuracy 0.91
+[unlikelihood alpha=0.1] step 1381/1404  loss 155.827  accuracy 0.97
+[eval unlikelihood_alpha0.1] step 1400  reward 0.568  kl 0.157  win rate 0.59
+[unlikelihood alpha=0.1] step 1401/1404  loss 166.922  accuracy 0.91
+[eval unlikelihood_alpha0.1] step 1404  reward 0.569  kl 0.158  win rate 0.59
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2803.67it/s]
+[eval unlikelihood_alpha1] step 0  reward 0.452  kl 0.000  win rate 0.50
+[unlikelihood alpha=1] step 1/1404  loss -0.622  accuracy 0.47
+[unlikelihood alpha=1] step 21/1404  loss 1.053  accuracy 0.62
+[unlikelihood alpha=1] step 41/1404  loss -2.358  accuracy 0.75
+[unlikelihood alpha=1] step 61/1404  loss -1.624  accuracy 0.69
+[unlikelihood alpha=1] step 81/1404  loss 7.445  accuracy 0.67
+[eval unlikelihood_alpha1] step 100  reward 0.522  kl 0.051  win rate 0.55
+[unlikelihood alpha=1] step 101/1404  loss 3.531  accuracy 0.80
+[unlikelihood alpha=1] step 121/1404  loss -0.389  accuracy 0.69
+[unlikelihood alpha=1] step 141/1404  loss -3.472  accuracy 0.70
+[unlikelihood alpha=1] step 161/1404  loss 2.614  accuracy 0.73
+[unlikelihood alpha=1] step 181/1404  loss 4.385  accuracy 0.77
+[eval unlikelihood_alpha1] step 200  reward 0.648  kl 0.392  win rate 0.66
+[unlikelihood alpha=1] step 201/1404  loss 1.744  accuracy 0.67
+[unlikelihood alpha=1] step 221/1404  loss 1.743  accuracy 0.80
+[unlikelihood alpha=1] step 241/1404  loss -6.457  accuracy 0.75
+[unlikelihood alpha=1] step 261/1404  loss 2.084  accuracy 0.69
+[unlikelihood alpha=1] step 281/1404  loss -7.832  accuracy 0.84
+[eval unlikelihood_alpha1] step 300  reward 0.761  kl 1.085  win rate 0.73
+[unlikelihood alpha=1] step 301/1404  loss 6.424  accuracy 0.73
+[unlikelihood alpha=1] step 321/1404  loss 5.949  accuracy 0.64
+[unlikelihood alpha=1] step 341/1404  loss 2.587  accuracy 0.69
+[unlikelihood alpha=1] step 361/1404  loss 5.721  accuracy 0.80
+[unlikelihood alpha=1] step 381/1404  loss -3.708  accuracy 0.62
+[eval unlikelihood_alpha1] step 400  reward 0.824  kl 2.109  win rate 0.78
+[unlikelihood alpha=1] step 401/1404  loss -5.690  accuracy 0.73
+[unlikelihood alpha=1] step 421/1404  loss -5.787  accuracy 0.75
+[unlikelihood alpha=1] step 441/1404  loss -5.047  accuracy 0.78
+[unlikelihood alpha=1] step 461/1404  loss -14.215  accuracy 0.61
+[unlikelihood alpha=1] step 481/1404  loss -14.197  accuracy 0.75
+[eval unlikelihood_alpha1] step 500  reward 0.882  kl 3.483  win rate 0.84
+[unlikelihood alpha=1] step 501/1404  loss -8.503  accuracy 0.77
+[unlikelihood alpha=1] step 521/1404  loss -0.620  accuracy 0.75
+[unlikelihood alpha=1] step 541/1404  loss -3.939  accuracy 0.59
+[unlikelihood alpha=1] step 561/1404  loss -5.560  accuracy 0.55
+[unlikelihood alpha=1] step 581/1404  loss -10.096  accuracy 0.80
+[eval unlikelihood_alpha1] step 600  reward 0.929  kl 5.140  win rate 0.88
+[unlikelihood alpha=1] step 601/1404  loss -2.930  accuracy 0.64
+[unlikelihood alpha=1] step 621/1404  loss -8.777  accuracy 0.66
+[unlikelihood alpha=1] step 641/1404  loss -1.483  accuracy 0.72
+[unlikelihood alpha=1] step 661/1404  loss -3.458  accuracy 0.67
+[unlikelihood alpha=1] step 681/1404  loss -11.936  accuracy 0.75
+[eval unlikelihood_alpha1] step 700  reward 0.951  kl 7.296  win rate 0.92
+[unlikelihood alpha=1] step 701/1404  loss -8.048  accuracy 0.67
+[unlikelihood alpha=1] step 721/1404  loss -7.528  accuracy 0.75
+[unlikelihood alpha=1] step 741/1404  loss -4.538  accuracy 0.70
+[unlikelihood alpha=1] step 761/1404  loss -2.473  accuracy 0.70
+[unlikelihood alpha=1] step 781/1404  loss -2.854  accuracy 0.59
+[eval unlikelihood_alpha1] step 800  reward 0.961  kl 9.893  win rate 0.93
+[unlikelihood alpha=1] step 801/1404  loss -10.254  accuracy 0.67
+[unlikelihood alpha=1] step 821/1404  loss -16.895  accuracy 0.70
+[unlikelihood alpha=1] step 841/1404  loss -6.349  accuracy 0.66
+[unlikelihood alpha=1] step 861/1404  loss 0.966  accuracy 0.72
+[unlikelihood alpha=1] step 881/1404  loss -4.728  accuracy 0.61
+[eval unlikelihood_alpha1] step 900  reward 0.975  kl 13.066  win rate 0.95
+[unlikelihood alpha=1] step 901/1404  loss -12.840  accuracy 0.70
+[unlikelihood alpha=1] step 921/1404  loss -14.737  accuracy 0.66
+[unlikelihood alpha=1] step 941/1404  loss 0.222  accuracy 0.72
+[unlikelihood alpha=1] step 961/1404  loss -19.308  accuracy 0.83
+[unlikelihood alpha=1] step 981/1404  loss -15.911  accuracy 0.78
+[eval unlikelihood_alpha1] step 1000  reward 0.975  kl 16.913  win rate 0.96
+[unlikelihood alpha=1] step 1001/1404  loss -18.484  accuracy 0.77
+[unlikelihood alpha=1] step 1021/1404  loss -3.617  accuracy 0.75
+[unlikelihood alpha=1] step 1041/1404  loss -0.505  accuracy 0.70
+[unlikelihood alpha=1] step 1061/1404  loss -16.116  accuracy 0.77
+[unlikelihood alpha=1] step 1081/1404  loss -11.784  accuracy 0.69
+[eval unlikelihood_alpha1] step 1100  reward 0.976  kl 21.355  win rate 0.97
+[unlikelihood alpha=1] step 1101/1404  loss -9.549  accuracy 0.72
+[unlikelihood alpha=1] step 1121/1404  loss -14.422  accuracy 0.66
+[unlikelihood alpha=1] step 1141/1404  loss -17.269  accuracy 0.69
+[unlikelihood alpha=1] step 1161/1404  loss -5.206  accuracy 0.72
+[unlikelihood alpha=1] step 1181/1404  loss -16.031  accuracy 0.69
+[eval unlikelihood_alpha1] step 1200  reward 0.985  kl 26.727  win rate 0.98
+[unlikelihood alpha=1] step 1201/1404  loss -13.999  accuracy 0.64
+[unlikelihood alpha=1] step 1221/1404  loss -4.572  accuracy 0.61
+[unlikelihood alpha=1] step 1241/1404  loss -4.930  accuracy 0.69
+[unlikelihood alpha=1] step 1261/1404  loss -6.764  accuracy 0.59
+[unlikelihood alpha=1] step 1281/1404  loss -23.397  accuracy 0.64
+[eval unlikelihood_alpha1] step 1300  reward 0.988  kl 34.669  win rate 0.98
+[unlikelihood alpha=1] step 1301/1404  loss -18.723  accuracy 0.67
+[unlikelihood alpha=1] step 1321/1404  loss -10.633  accuracy 0.64
+[unlikelihood alpha=1] step 1341/1404  loss -9.335  accuracy 0.72
+[unlikelihood alpha=1] step 1361/1404  loss -17.264  accuracy 0.69
+[unlikelihood alpha=1] step 1381/1404  loss -35.103  accuracy 0.73
+[eval unlikelihood_alpha1] step 1400  reward 0.987  kl 45.727  win rate 0.98
+[unlikelihood alpha=1] step 1401/1404  loss -10.458  accuracy 0.64
+[eval unlikelihood_alpha1] step 1404  reward 0.985  kl 46.475  win rate 0.98
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2716.78it/s]
+[eval ppo_kl3] step 0  reward 0.452  kl 0.000  win rate 0.50
+[ppo target_kl=3] iteration 1/300  reward 0.421  kl 0.00
+[ppo target_kl=3] iteration 11/300  reward 0.717  kl 2.65
+[ppo target_kl=3] iteration 21/300  reward 0.780  kl 4.85
+[eval ppo_kl3] step 25  reward 0.805  kl 5.121  win rate 0.78
+[ppo target_kl=3] iteration 31/300  reward 0.812  kl 5.58
+[ppo target_kl=3] iteration 41/300  reward 0.757  kl 5.77
+[eval ppo_kl3] step 50  reward 0.773  kl 6.998  win rate 0.74
+[ppo target_kl=3] iteration 51/300  reward 0.703  kl 6.67
+[ppo target_kl=3] iteration 61/300  reward 0.752  kl 7.68
+[ppo target_kl=3] iteration 71/300  reward 0.765  kl 8.53
+[eval ppo_kl3] step 75  reward 0.766  kl 8.378  win rate 0.72
+[ppo target_kl=3] iteration 81/300  reward 0.734  kl 8.54
+[ppo target_kl=3] iteration 91/300  reward 0.797  kl 8.72
+[eval ppo_kl3] step 100  reward 0.759  kl 9.122  win rate 0.72
+[ppo target_kl=3] iteration 101/300  reward 0.827  kl 9.55
+[ppo target_kl=3] iteration 111/300  reward 0.671  kl 8.82
+[ppo target_kl=3] iteration 121/300  reward 0.780  kl 8.26
+[eval ppo_kl3] step 125  reward 0.703  kl 9.338  win rate 0.69
+[ppo target_kl=3] iteration 131/300  reward 0.685  kl 9.79
+[ppo target_kl=3] iteration 141/300  reward 0.656  kl 9.94
+[eval ppo_kl3] step 150  reward 0.661  kl 10.284  win rate 0.65
+[ppo target_kl=3] iteration 151/300  reward 0.659  kl 9.90
+[ppo target_kl=3] iteration 161/300  reward 0.486  kl 11.13
+[ppo target_kl=3] iteration 171/300  reward 0.746  kl 13.01
+[eval ppo_kl3] step 175  reward 0.627  kl 11.549  win rate 0.64
+[ppo target_kl=3] iteration 181/300  reward 0.698  kl 12.04
+[ppo target_kl=3] iteration 191/300  reward 0.549  kl 13.25
+[eval ppo_kl3] step 200  reward 0.602  kl 12.783  win rate 0.60
+[ppo target_kl=3] iteration 201/300  reward 0.560  kl 13.55
+[ppo target_kl=3] iteration 211/300  reward 0.670  kl 12.67
+[ppo target_kl=3] iteration 221/300  reward 0.683  kl 11.93
+[eval ppo_kl3] step 225  reward 0.597  kl 11.643  win rate 0.60
+[ppo target_kl=3] iteration 231/300  reward 0.591  kl 11.47
+[ppo target_kl=3] iteration 241/300  reward 0.575  kl 11.55
+[eval ppo_kl3] step 250  reward 0.617  kl 11.505  win rate 0.59
+[ppo target_kl=3] iteration 251/300  reward 0.605  kl 11.98
+[ppo target_kl=3] iteration 261/300  reward 0.607  kl 12.15
+[ppo target_kl=3] iteration 271/300  reward 0.701  kl 11.91
+[eval ppo_kl3] step 275  reward 0.629  kl 12.140  win rate 0.59
+[ppo target_kl=3] iteration 281/300  reward 0.654  kl 12.34
+[ppo target_kl=3] iteration 291/300  reward 0.670  kl 11.84
+[eval ppo_kl3] step 300  reward 0.622  kl 11.598  win rate 0.59
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2778.62it/s]
+[eval ppo_kl6] step 0  reward 0.452  kl 0.000  win rate 0.50
+[ppo target_kl=6] iteration 1/300  reward 0.421  kl 0.00
+[ppo target_kl=6] iteration 11/300  reward 0.717  kl 2.65
+[ppo target_kl=6] iteration 21/300  reward 0.842  kl 4.50
+[eval ppo_kl6] step 25  reward 0.799  kl 5.804  win rate 0.78
+[ppo target_kl=6] iteration 31/300  reward 0.838  kl 6.53
+[ppo target_kl=6] iteration 41/300  reward 0.765  kl 8.11
+[eval ppo_kl6] step 50  reward 0.837  kl 8.633  win rate 0.80
+[ppo target_kl=6] iteration 51/300  reward 0.785  kl 8.77
+[ppo target_kl=6] iteration 61/300  reward 0.827  kl 9.73
+[ppo target_kl=6] iteration 71/300  reward 0.826  kl 11.42
+[eval ppo_kl6] step 75  reward 0.827  kl 11.999  win rate 0.76
+[ppo target_kl=6] iteration 81/300  reward 0.903  kl 11.75
+[ppo target_kl=6] iteration 91/300  reward 0.853  kl 12.16
+[eval ppo_kl6] step 100  reward 0.849  kl 12.326  win rate 0.77
+[ppo target_kl=6] iteration 101/300  reward 0.836  kl 14.29
+[ppo target_kl=6] iteration 111/300  reward 0.873  kl 11.77
+[ppo target_kl=6] iteration 121/300  reward 0.842  kl 11.40
+[eval ppo_kl6] step 125  reward 0.775  kl 11.324  win rate 0.72
+[ppo target_kl=6] iteration 131/300  reward 0.811  kl 11.50
+[ppo target_kl=6] iteration 141/300  reward 0.780  kl 11.36
+[eval ppo_kl6] step 150  reward 0.721  kl 10.857  win rate 0.68
+[ppo target_kl=6] iteration 151/300  reward 0.640  kl 11.16
+[ppo target_kl=6] iteration 161/300  reward 0.685  kl 10.82
+[ppo target_kl=6] iteration 171/300  reward 0.794  kl 11.32
+[eval ppo_kl6] step 175  reward 0.688  kl 10.818  win rate 0.65
+[ppo target_kl=6] iteration 181/300  reward 0.701  kl 11.22
+[ppo target_kl=6] iteration 191/300  reward 0.763  kl 10.73
+[eval ppo_kl6] step 200  reward 0.660  kl 10.967  win rate 0.63
+[ppo target_kl=6] iteration 201/300  reward 0.516  kl 12.00
+[ppo target_kl=6] iteration 211/300  reward 0.731  kl 11.64
+[ppo target_kl=6] iteration 221/300  reward 0.642  kl 12.58
+[eval ppo_kl6] step 225  reward 0.615  kl 12.296  win rate 0.61
+[ppo target_kl=6] iteration 231/300  reward 0.573  kl 11.97
+[ppo target_kl=6] iteration 241/300  reward 0.602  kl 11.38
+[eval ppo_kl6] step 250  reward 0.612  kl 11.656  win rate 0.59
+[ppo target_kl=6] iteration 251/300  reward 0.593  kl 11.47
+[ppo target_kl=6] iteration 261/300  reward 0.608  kl 11.68
+[ppo target_kl=6] iteration 271/300  reward 0.660  kl 13.15
+[eval ppo_kl6] step 275  reward 0.613  kl 11.967  win rate 0.58
+[ppo target_kl=6] iteration 281/300  reward 0.656  kl 11.59
+[ppo target_kl=6] iteration 291/300  reward 0.667  kl 11.87
+[eval ppo_kl6] step 300  reward 0.618  kl 11.640  win rate 0.59
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2773.12it/s]
+[eval ppo_kl12] step 0  reward 0.452  kl 0.000  win rate 0.50
+[ppo target_kl=12] iteration 1/300  reward 0.421  kl 0.00
+[ppo target_kl=12] iteration 11/300  reward 0.717  kl 2.65
+[ppo target_kl=12] iteration 21/300  reward 0.842  kl 4.50
+[eval ppo_kl12] step 25  reward 0.794  kl 5.771  win rate 0.77
+[ppo target_kl=12] iteration 31/300  reward 0.858  kl 7.15
+[ppo target_kl=12] iteration 41/300  reward 0.782  kl 8.17
+[eval ppo_kl12] step 50  reward 0.898  kl 9.711  win rate 0.84
+[ppo target_kl=12] iteration 51/300  reward 0.874  kl 9.74
+[ppo target_kl=12] iteration 61/300  reward 0.905  kl 11.75
+[ppo target_kl=12] iteration 71/300  reward 0.921  kl 16.06
+[eval ppo_kl12] step 75  reward 0.935  kl 17.413  win rate 0.84
+[ppo target_kl=12] iteration 81/300  reward 0.896  kl 18.22
+[ppo target_kl=12] iteration 91/300  reward 0.967  kl 17.31
+[eval ppo_kl12] step 100  reward 0.928  kl 18.523  win rate 0.83
+[ppo target_kl=12] iteration 101/300  reward 0.920  kl 19.85
+[ppo target_kl=12] iteration 111/300  reward 0.983  kl 15.75
+[ppo target_kl=12] iteration 121/300  reward 0.920  kl 15.73
+[eval ppo_kl12] step 125  reward 0.913  kl 16.551  win rate 0.81
+[ppo target_kl=12] iteration 131/300  reward 0.935  kl 14.16
+[ppo target_kl=12] iteration 141/300  reward 0.903  kl 14.85
+[eval ppo_kl12] step 150  reward 0.843  kl 14.615  win rate 0.75
+[ppo target_kl=12] iteration 151/300  reward 0.889  kl 15.64
+[ppo target_kl=12] iteration 161/300  reward 0.812  kl 15.98
+[ppo target_kl=12] iteration 171/300  reward 0.920  kl 15.67
+[eval ppo_kl12] step 175  reward 0.828  kl 14.724  win rate 0.73
+[ppo target_kl=12] iteration 181/300  reward 0.872  kl 14.55
+[ppo target_kl=12] iteration 191/300  reward 0.842  kl 14.16
+[eval ppo_kl12] step 200  reward 0.771  kl 13.605  win rate 0.71
+[ppo target_kl=12] iteration 201/300  reward 0.716  kl 13.13
+[ppo target_kl=12] iteration 211/300  reward 0.733  kl 12.34
+[ppo target_kl=12] iteration 221/300  reward 0.788  kl 11.70
+[eval ppo_kl12] step 225  reward 0.689  kl 11.341  win rate 0.64
+[ppo target_kl=12] iteration 231/300  reward 0.758  kl 11.52
+[ppo target_kl=12] iteration 241/300  reward 0.684  kl 11.42
+[eval ppo_kl12] step 250  reward 0.705  kl 11.302  win rate 0.65
+[ppo target_kl=12] iteration 251/300  reward 0.706  kl 12.11
+[ppo target_kl=12] iteration 261/300  reward 0.733  kl 11.53
+[ppo target_kl=12] iteration 271/300  reward 0.853  kl 11.59
+[eval ppo_kl12] step 275  reward 0.707  kl 10.981  win rate 0.67
+[ppo target_kl=12] iteration 281/300  reward 0.743  kl 11.16
+[ppo target_kl=12] iteration 291/300  reward 0.746  kl 10.77
+[eval ppo_kl12] step 300  reward 0.712  kl 10.759  win rate 0.66
+[done] /kaggle/working/dpo-rlhf/lm/results/imdb
